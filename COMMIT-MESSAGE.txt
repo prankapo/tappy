@@ -1,0 +1,3 @@
+First commit of Tappy - Tangling Program in Python
+
+At present Tappy only supports literate programs written in markdown files.  

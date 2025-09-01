@@ -1,0 +1,8 @@
+.DS_Store
+build/
+tappy.egg-info/
+tappy-current.py
+trippy.py
+*.pdf
+tests/test-c-*.c
+tests/primes-py-*.py
